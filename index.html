@@ -1,0 +1,35 @@
+<h1>sup dude</h1>
+
+<style>
+  body {
+    background: white;
+    color: blue;</head>
+
+<body>
+
+  <h1 id="text">Click the button</h1>
+  <button onclick="handleClick()">press me</button>
+
+  <script>
+    let clickedOnce = false;
+
+    function handleClick() {
+      const text = document.getElementById("text");
+
+      if (!clickedOnce) {
+        text.innerText = "nothing happens here";
+        clickedOnce = true;
+      } else {
+        text.innerText = "i told u it does literally nothing 😂";
+      }
+    }
+  </script>
+
+</body>
+</html>
+Give feedback
+    font-family: sans;
+    text-align: center;
+    margin-top: 204px;
+  }
+</style>
